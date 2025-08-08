@@ -1,0 +1,142 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+*.log
+logs/
+*.log.*
+
+# Large Model Files and Cache (DO NOT COMMIT)
+trained_models/
+*.pth
+*.pkl
+*.bin
+*.h5
+*.model
+*.pt
+
+# Dataset (DO NOT COMMIT - too large)
+data/
+*.csv
+*.json
+*.txt
+*.parquet
+
+# Temporary files
+temp/
+tmp/
+*.tmp
+*.temp
+
+# Environment variables
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Node modules (for frontend)
+frontend/node_modules/
+frontend/build/
+frontend/dist/
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+
+# Package lock files (optional - you can include these)
+# frontend/package-lock.json
+# frontend/yarn.lock
+
+# Jupyter Notebooks checkpoints
+.ipynb_checkpoints/
+
+# Testing
+.coverage
+.pytest_cache/
+htmlcov/
+
+# Build artifacts
+*.egg-info/
+build/
+dist/
+
+# Machine Learning artifacts
+*.pkl
+*.joblib
+*.h5
+*.hdf5
+wandb/
+mlruns/
+experiments/
+
+# Evaluation results
+evaluation/
+results/
+output/
+
+# Cache directories
+.cache/
+cache/
+
+# Documentation build
+docs/_build/
+
+# PyTorch specific
+*.pth.tar
+
+# TensorFlow specific
+*.pb
+saved_model/
+checkpoint
+*.ckpt*
+*.meta
+*.index
+
+# Hugging Face cache
+.cache/huggingface/
